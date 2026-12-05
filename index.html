@@ -120,7 +120,7 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .plist li{display:grid;grid-template-columns:64px minmax(0,1fr);gap:16px;padding:14px 0;border-top:1px solid var(--line);font-size:15.5px}
 .plist .yr{font-weight:600;color:var(--blue)}
 .plist .j{font-style:italic}
-.plist .note{display:block;color:var(--soft);font-size:14.5px}
+.plist .note{display:block;color:var(--soft);font-size:14.5px}.plist .st{color:var(--soft);font-style:italic;white-space:nowrap}
 .badge{display:inline-block;font-size:12.5px;font-weight:600;color:#fff;background:#1b63c6;border-radius:999px;padding:1px 9px;margin-left:6px;white-space:nowrap}
 .subhead{font:600 19px "Noto Serif",serif;color:var(--navy);margin:30px 0 4px}
 .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:18px}
@@ -157,7 +157,7 @@ button.cover{cursor:zoom-in}
 .kind{display:inline-block;font-size:12px;font-weight:600;border-radius:4px;padding:1px 8px;margin-top:10px;background:var(--panel);color:var(--navy);border:1px solid var(--line)}
 .pgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px}
 .pgrid button{position:relative;aspect-ratio:4/3;border:0;padding:0;border-radius:10px;overflow:hidden;cursor:zoom-in;background:var(--panel)}
-.pgrid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.pgrid img{width:100%;height:100%;object-fit:cover;object-position:center 22%;display:block;transition:transform .3s}
 .pgrid button:hover img{transform:scale(1.04)}
 .pgrid span{position:absolute;inset:auto 0 0 0;padding:18px 10px 8px;background:linear-gradient(transparent,rgba(10,24,45,.85));color:#fff;font-size:13px;text-align:left}
 .pempty{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:12px}
@@ -190,7 +190,7 @@ a.rpub:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(15,37,71,.16
 .lb figcaption{color:#dfe8f5;margin-top:10px;font-size:15px}
 .lb button{position:absolute;min-width:48px;min-height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:24px;cursor:pointer}
 .lb .x{top:12px;right:12px}.lb .pv{left:12px;top:50%}.lb .nx{right:12px;top:50%}
-.hobbies{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.hobbies{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.hob p{font-size:14.5px;color:var(--soft);margin:0}.hob .q{font:italic 400 16px/1.45 "Noto Serif",serif;color:var(--navy);margin:2px 0 10px}.hob .qt{font-size:13.5px;margin:-6px 0 10px}
 .gallery{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:18px;padding-bottom:6px}
 .gallery figure{flex:0 0 min(75%,280px);margin:0;scroll-snap-align:start}
 .gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;display:block}
@@ -257,12 +257,23 @@ footer a{color:#fff}
 .hg li{padding:7px 0;border-top:1px solid var(--line);font-size:14.5px}
 .hg li:first-child{border-top:0}
 .subsec{font:600 22px "Noto Serif",serif;color:var(--navy);margin:34px 0 14px}
+.clist{list-style:none;padding:0;margin:0}
+.clist li{display:grid;grid-template-columns:110px minmax(0,1fr);gap:16px;padding:12px 0;border-top:1px solid var(--line);font-size:15px}
+.clist .cy{font-weight:600;color:var(--blue);white-space:nowrap}
+.clist .cp{color:var(--soft)}
+.clist i{display:block;color:var(--soft);font-size:14.5px;margin-top:2px}
+.clist .kind{margin:0 0 0 6px;vertical-align:1px}
+.milestone{margin:22px 0 0;max-width:340px}
+.milestone .cover{aspect-ratio:3/4;border-radius:12px;overflow:hidden;box-shadow:0 10px 26px rgba(15,37,71,.16)}
+.milestone figcaption{font-size:14px;color:var(--soft);margin-top:8px;font-style:italic}
+.hg .honours li:first-child{border-top:0}
+.muted{color:var(--soft)}
 @media(max-width:1180px){.top nav{display:none}}
-@media(max-width:1000px){.ri,.methods{grid-template-columns:repeat(2,minmax(0,1fr))}.row3{grid-template-columns:minmax(0,1fr)}.aboutg{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:1000px){.ri,.methods,.hobbies{grid-template-columns:repeat(2,minmax(0,1fr))}.row3{grid-template-columns:minmax(0,1fr)}.aboutg{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.hcontent{margin:24px 14px;padding:28px 14px 30px;background:rgba(255,255,255,.72);border-radius:18px;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
  .themes4{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:18px}.themes4 li:nth-child(3){border-left:0}.ci{width:64px;height:64px}.ci svg{width:36px;height:36px}.themes4 li{font-size:14px}
- .two,.journey,.connect,.hobbies{grid-template-columns:minmax(0,1fr)}.proj{grid-template-columns:110px minmax(0,1fr)}}
-@media(max-width:560px){.ri,.methods{grid-template-columns:minmax(0,1fr)}.plist li{grid-template-columns:minmax(0,1fr);gap:0}.timeline li,.jt li{grid-template-columns:minmax(0,1fr);gap:0}.pf{grid-template-columns:60px minmax(0,1fr);gap:14px}.tile{width:60px;height:78px;padding:8px 6px}.tile b{font-size:13px}.tile b.long{font-size:10px}.poscard dl{grid-template-columns:minmax(0,1fr);gap:0 }.poscard dd{margin-bottom:8px}}
+ .two,.journey,.connect{grid-template-columns:minmax(0,1fr)}.proj{grid-template-columns:110px minmax(0,1fr)}}
+@media(max-width:560px){.ri,.methods,.hobbies{grid-template-columns:minmax(0,1fr)}.clist li{grid-template-columns:minmax(0,1fr);gap:0}.plist li{grid-template-columns:minmax(0,1fr);gap:0}.timeline li,.jt li{grid-template-columns:minmax(0,1fr);gap:0}.pf{grid-template-columns:60px minmax(0,1fr);gap:14px}.tile{width:60px;height:78px;padding:8px 6px}.tile b{font-size:13px}.tile b.long{font-size:10px}.poscard dl{grid-template-columns:minmax(0,1fr);gap:0 }.poscard dd{margin-bottom:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pgrid img{transition:none}}
 </style>
 </head>
@@ -332,7 +343,7 @@ footer a{color:#fff}
 
 <header class="top"><div class="wrap">
  <a class="brand" href="#home">Dr. Arvind Shukla</a>
- <nav aria-label="Main"><a href="#home">Home</a><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#projects">Projects</a><a href="#journey">Academic Journey</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
+ <nav aria-label="Main"><a href="#home">Home</a><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#journey">Academic Journey</a><a href="#gallery">Gallery</a><a href="#contact">Contact</a></nav>
 </div></header>
 
 <section class="hero" id="home">
@@ -452,7 +463,6 @@ footer a{color:#fff}
  <a href="#about"><svg class="i" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>About</a>
  <a href="#research"><svg class="i" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/></svg>Research</a>
  <a href="#publications"><svg class="i" viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6z"/><path d="M14 2v6h6M9 13h8M9 17h8"/></svg>Publications</a>
- <a href="#projects"><svg class="i" viewBox="0 0 24 24"><path d="M3 6h7l2 2h9v12H3z"/></svg>Projects</a>
  <a href="#journey"><svg class="i" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 3 9 3 12 0v-5"/></svg>Academic Journey</a>
  <a href="#gallery"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-8 8"/></svg>Gallery</a>
  <a href="#contact"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Contact</a>
@@ -480,13 +490,13 @@ footer a{color:#fff}
  <div class="panel">
   <h3><svg class="i" viewBox="0 0 24 24"><path d="M4 5h13v14H6a2 2 0 0 1-2-2z"/><path d="M17 9h3v8a2 2 0 0 1-2 2M8 9h5M8 13h5"/></svg>In the Media</h3>
   <ul class="mtop" id="mediaTop"></ul>
-  <a class="more" href="#news">All news &amp; media →</a>
+  <a class="more" href="#media">All media coverage →</a>
  </div>
  <div class="panel">
   <h3><svg class="i" viewBox="0 0 24 24"><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 14v4M8 21h8"/></svg>Academic Highlights</h3>
   <ul class="timeline">
    <li><b>2024–Present</b><span>Postdoctoral Researcher, HUJI, Israel</span></li>
-   <li><b>2025</b><span>PhD in Marine Sciences, CSIR-NIO / Goa University</span></li>
+   <li><b>2025</b><span>PhD in Marine Science, CSIR-NIO / Goa University</span></li>
    <li><b>2017</b><span>M.Sc. Applied Geology, University of Allahabad</span></li>
    <li><b>2015</b><span>B.Sc. Physics, Mathematics &amp; Geology, University of Allahabad</span></li>
   </ul>
@@ -503,9 +513,10 @@ footer a{color:#fff}
  <h2>About</h2>
  <div class="aboutg">
   <div>
-   <p>I am an isotope geochemist and paleoceanographer, currently a postdoctoral researcher at the Fredy &amp; Nadine Herrmann Institute of Earth Sciences, The Hebrew University of Jerusalem, where I work with Dr. Netta Shalev. My current research uses stable and radiogenic strontium isotopes in soils, dust, carbonate parent materials and rivers to understand continental weathering and its links to the marine Sr cycle and the carbon cycle.</p>
-   <p>I completed my PhD in Marine Sciences in February 2025 at CSIR-National Institute of Oceanography (Goa University), in Prof. Sunil Kumar Singh’s IsoBioGeoChem Laboratory. My thesis, <i>“Tracing Sediment Provenances and Paleo-circulation in the Northern and Equatorial Indian Ocean”</i>, used Sr–Nd isotopes to trace dust and sediment sources and to reconstruct deep- and intermediate-water circulation from millennial to tectonic timescales.</p>
-   <p>Before that, I studied geology at the University of Allahabad (B.Sc. in Physics, Mathematics and Geology; M.Sc. in Applied Geology), supported by DST-INSPIRE throughout my studies and PhD. Alongside research, I am the Founding President of Paleo ECR India and serve the IIOE-2 Early Career Scientist Network and the PAGES Early-Career Network.</p>
+   <p>I am an isotope geochemist and paleoceanographer. I am currently a postdoctoral researcher at the Fredy &amp; Nadine Herrmann Institute of Earth Sciences, The Hebrew University of Jerusalem, working with Dr. Netta Shalev. My research uses stable and radiogenic strontium isotopes in soils, dust, carbonate parent materials and rivers to understand continental weathering and its links to the marine Sr cycle and the global carbon cycle.</p>
+   <p>I completed my PhD in Marine Science in February 2025 at CSIR-National Institute of Oceanography (Goa University), in Prof. Sunil Kumar Singh’s IsoBioGeoChem Laboratory. My thesis, <i>“Tracing Sediment Provenances and Paleo-circulation in the Northern and Equatorial Indian Ocean”</i>, used Sr–Nd isotopes to trace dust and sediment sources and to reconstruct deep- and intermediate-water circulation from millennial to tectonic timescales.</p>
+   <p>My work combines fieldwork, clean-laboratory chemistry and mass spectrometry. I have more than six years of experience measuring Sr and Nd isotopes on MC-ICP-MS, and I have taken part in research cruises in the Arabian Sea to collect seawater, aerosol and sediment samples.</p>
+   <p>I studied geology at the University of Allahabad (B.Sc. in Physics, Mathematics and Geology; M.Sc. in Applied Geology), supported by DST-INSPIRE throughout my studies and PhD. Alongside research, I am the Founding President of Paleo ECR India, a Core Committee Member of the IIOE-2 Early Career Scientist Network, and Regional Representative (Israel) of the PAGES Early-Career Network.</p>
   </div>
   <aside class="poscard">
    <img class="aboutphoto" id="aboutPhoto" alt="Dr. Arvind Shukla">
@@ -516,7 +527,6 @@ footer a{color:#fff}
     <dt>Working with</dt><dd>Dr. Netta Shalev</dd>
     <dt>Focus</dt><dd>Stable &amp; radiogenic Sr isotopes, weathering, carbon cycle</dd>
    </dl>
-   <div class="glance" id="glance"></div>
   </aside>
  </div>
 </div></section>
@@ -526,37 +536,28 @@ footer a{color:#fff}
  <div class="two">
   <div class="rcard">
    <span class="kicker">Current · Postdoctoral research (2024–)</span>
-   <h3>Weathering, rivers and the carbon cycle</h3>
-   <p>At the Hebrew University I apply stable (δ⁸⁸/⁸⁶Sr) and radiogenic (⁸⁷Sr/⁸⁶Sr) Sr isotopes to soils, dust and carbonate parent materials to resolve Sr sources, preferential weathering and pedogenic redistribution – linking continental weathering to the marine Sr cycle and atmospheric CO₂ consumption.</p>
-   <ul><li>Stable Sr isotope fractionation during weathering and pedogenesis</li><li>Stable Sr isotopes as tracers of the origin of riverine sulfate</li><li>Mixing–reaction model of riverine Sr built in MATLAB</li></ul>
+   <h3>Weathering, rivers and the global carbon cycle</h3>
+   <p>At the Hebrew University, I use stable (δ⁸⁸/⁸⁶Sr) and radiogenic (⁸⁷Sr/⁸⁶Sr) Sr isotopes in soils, dust, carbonate parent materials and rivers to understand how continental weathering shapes the global carbon cycle and carbon budget. Silicate weathering removes CO₂ from the atmosphere, while carbonate weathering is generally considered CO₂-neutral over long timescales. However, the role of carbonate weathering is more complex and remains less well constrained: when carbonates are weathered by acids other than carbonic acid, such as sulfuric acid, CO₂ is released from rocks into the atmosphere, partially counteracting CO₂ removal by silicate weathering. My work aims to better quantify these processes.</p>
+   <ul><li><b>Soils:</b> stable Sr isotope fractionation during weathering and pedogenesis</li><li><b>Rivers:</b> stable Sr isotopes as tracers of weathering sources and the origin of riverine sulfate</li><li><b>River modelling:</b> developing a mixing–reaction model (MATLAB) to quantify weathering processes in rivers</li><li><b>Carbon budget:</b> constraining the contributions of silicate, carbonate and sulfuric-acid weathering to CO₂ removal and release</li></ul>
   </div>
   <div class="rcard">
    <span class="kicker past">PhD research (CSIR-NIO, Goa)</span>
    <h3>Indian Ocean dust, provenance and circulation</h3>
-   <p>I used Sr–Nd isotopes to trace sediment provenance, aeolian dust sources and paleo-ocean circulation in the Northern and Equatorial Indian Ocean, from millennial to tectonic timescales.</p>
-   <ul><li>Antarctic Intermediate Water in the Arabian Sea during the Younger Dryas and Heinrich Stadials</li><li>Arabian Sea deep-water Nd isotopes over the last 41–53 ka</li><li>Dust sources over the Arabian Sea and equatorial Indian Ocean</li><li>Indian Ocean circulation over the past 30 Ma (DSDP Site 237) and the Tethys and Indonesian gateways</li></ul>
+   <p>I used isotopic (Sr–Nd) and geochemical proxies to trace sediment provenance, aeolian dust sources and paleo-ocean circulation in the Northern and Equatorial Indian Ocean, from millennial to tectonic timescales.</p>
+   <ul><li>Antarctic Intermediate Water in the Arabian Sea during the Younger Dryas and Heinrich Stadials</li><li>Arabian Sea deep-water Nd isotopes over the past ~53 ka</li><li>Dust sources over the Arabian Sea and equatorial Indian Ocean</li><li>Indian Ocean circulation over the past 30 Ma and its connection to the closing and opening of the Tethys and Indonesian gateways</li></ul>
   </div>
  </div>
  <p class="subsec">Methods &amp; expertise</p>
  <div class="methods" style="margin-top:0">
-  <div class="rcard"><div class="mi"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="10" rx="2"/><path d="M7 8V5h10v3M7 13h4M15 13h2"/></svg></div><h3>Mass Spectrometry &amp; Isotope Analysis</h3><p>MC-ICP-MS (Nu Plasma III) for stable and radiogenic Sr and Nd isotope measurements; double-spike stable Sr isotope analysis; HR-ICP-MS and ICP-OES.</p></div>
+  <div class="rcard"><div class="mi"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="10" rx="2"/><path d="M7 8V5h10v3M7 13h4M15 13h2"/></svg></div><h3>Mass Spectrometry &amp; Isotope Analysis</h3><p>MC-ICP-MS (Nu Plasma III) for Sr and Nd isotope measurements; double-spike stable Sr isotope analysis; HR-ICP-MS and ICP-OES.</p></div>
   <div class="rcard"><div class="mi"><svg class="i" viewBox="0 0 24 24"><path d="M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3"/><path d="M7 15h10"/></svg></div><h3>Wet-Laboratory &amp; Chemical Preparation</h3><p>Class 10,000 clean-laboratory operations, sample digestion, chemical purification and ion-exchange chromatography for marine sediments, laterites, foraminifera, soils, atmospheric dust, carbonates and authigenic phases.</p></div>
-  <div class="rcard"><div class="mi"><svg class="i" viewBox="0 0 24 24"><path d="M3 20h18M6 16v-5M11 16V7M16 16v-8M21 16V4"/></svg></div><h3>Data Analysis &amp; Scientific Tools</h3><p>MATLAB, Ocean Data View (ODV), ArcGIS/QGIS and Origin for geochemical data processing, visualisation, statistical analysis and spatial interpretation.</p></div>
+  <div class="rcard"><div class="mi"><svg class="i" viewBox="0 0 24 24"><path d="M3 20h18M6 16v-5M11 16V7M16 16v-8M21 16V4"/></svg></div><h3>Data Analysis &amp; Scientific Tools</h3><p>MATLAB, Ocean Data View (ODV), ArcGIS/QGIS, Origin and PAST for geochemical data processing, visualisation, statistical analysis and spatial interpretation.</p></div>
  </div>
 </div></section>
 
 <section class="band" id="publications"><div class="wrap">
  <h2>Publications</h2>
- <div class="stats" id="stats"></div>
- <p class="subsec" style="margin-top:6px">Journal articles</p>
  <ol class="plist" id="pubList"></ol>
- <p class="subsec">Manuscripts</p>
- <ol class="plist" id="msList"></ol>
-</div></section>
-
-<section class="band alt" id="projects"><div class="wrap">
- <h2>Research Projects</h2>
- <div class="projects" id="projList"></div>
 </div></section>
 
 <section class="band" id="journey"><div class="wrap">
@@ -565,54 +566,50 @@ footer a{color:#fff}
   <div>
    <ul class="timeline jt">
     <li><b>Sep 2024–Present</b><span><b>Postdoctoral Researcher</b><small>Fredy &amp; Nadine Herrmann Institute of Earth Sciences, The Hebrew University of Jerusalem, Israel. Working with Dr. Netta Shalev.</small></span></li>
-    <li><b>Feb 2025</b><span><b>PhD in Marine Sciences</b><small>CSIR-National Institute of Oceanography (CSIR-NIO) / Goa University, India. IsoBioGeoChem Laboratory | Supervisor: Prof. Sunil Kumar Singh.</small></span></li>
-    <li><b>2018–2023</b><span><b>PhD Research Fellowship</b><small>CSIR-NIO, Goa, India. DST-INSPIRE Junior Research Fellow (JRF) and Senior Research Fellow (SRF).</small></span></li>
+    <li><b>Feb 2025</b><span><b>PhD in Marine Science (Awarded)</b><small>CSIR-National Institute of Oceanography (CSIR-NIO) / Goa University, India. IsoBioGeoChem Laboratory | Supervisor: Prof. Sunil Kumar Singh. PhD research (2018–2023) supported by the DST-INSPIRE Fellowship (JRF and SRF).</small></span></li>
     <li><b>2015–2017</b><span><b>M.Sc. in Applied Geology</b><small>University of Allahabad, India. Including geological field training.</small></span></li>
     <li><b>2012–2015</b><span><b>B.Sc. in Physics, Mathematics and Geology</b><small>University of Allahabad, India.</small></span></li>
    </ul>
+   <figure class="milestone" id="milestone"></figure>
   </div>
   <div>
    <h3 style="margin-bottom:14px">Honours, Fellowships &amp; Academic Service</h3>
-   <div class="hgroups" id="honours"></div>
+   <div class="hg" id="honours"></div>
   </div>
  </div>
  <p class="subsec">Conferences &amp; Presentations</p>
- <div class="gcards" id="confList"></div>
+ <ul class="clist" id="confList"></ul>
 </div></section>
 
-<section class="band alt" id="news"><div class="wrap">
- <h2>News &amp; Media</h2>
- <div class="filters" id="filters" role="group" aria-label="Filter news"></div>
- <div class="news" id="postList"></div>
- <p class="subsec">In the media</p>
+<section class="band" id="media"><div class="wrap">
+ <h2>In the Media</h2>
  <ul class="media" id="mediaList"></ul>
 </div></section>
 
-<section class="band" id="gallery"><div class="wrap">
+<section class="band alt" id="gallery"><div class="wrap">
  <h2>Gallery</h2>
- <p class="muted" style="max-width:72ch">Research cruises, geological fieldwork, sampling, laboratory work, conferences and academic events. Click a picture to see the photos.</p>
- <p class="subsec" style="margin-top:20px">Research cruises &amp; fieldwork</p>
- <div class="gcards" id="fieldList"></div>
- <p class="subsec">Photos</p>
+ <p class="muted" style="max-width:72ch">Moments from research cruises, fieldwork, the lab, conferences, academic milestones and life beyond research. Click a photo to enlarge it.</p>
  <div class="filters" id="gFilters" role="group" aria-label="Filter photos"></div>
  <div class="pgrid" id="pGrid"></div>
+ <p class="subsec">Research cruises &amp; fieldwork</p>
+ <ul class="clist" id="fieldList"></ul>
 </div></section>
 
-<section class="band alt" id="personal"><div class="wrap">
+<section class="band" id="personal"><div class="wrap">
  <h2>Beyond the Lab</h2>
  <div class="hobbies">
-  <div class="rcard"><h3>Cricket</h3><p style="margin:0">Chennai Super Kings fan – I saw MS Dhoni play live in Bengaluru in 2019.</p></div>
-  <div class="rcard"><h3>Poetry</h3><p style="margin:0">I write poetry in my free time.</p></div>
-  <div class="rcard"><h3>Travel</h3><p style="margin:0">Exploring new countries and the landscapes that shape them.</p></div>
+  <div class="rcard hob"><div class="mi"><svg class="i" viewBox="0 0 24 24"><path d="M4 20l9-9M11 9l4-4 4 4-4 4z"/><circle cx="6" cy="6" r="2.5"/></svg></div><h3>Cricket</h3><p class="q">“Some lessons in patience I learned from the lab, the rest from watching Dhoni finish a chase.”</p><p>A Chennai Super Kings fan since the 2007 T20 World Cup final. I watched MS Dhoni hit 84* live at the Chinnaswamy in Bengaluru in 2019.</p></div>
+  <div class="rcard hob"><div class="mi"><svg class="i" viewBox="0 0 24 24"><path d="M4 20c4-1 7-4 10-8l5-7-7 5c-4 3-7 6-8 10z"/><path d="M4 20l6-6"/></svg></div><h3>Poetry</h3><p class="q" lang="hi">“शब्दों में ढूँढता हूँ वो, जो आँकड़ों में नहीं मिलता।”</p><p class="qt">(In words, I look for what numbers cannot hold.)</p><p>I write Hindi poetry: my way of making sense of life between samples and spreadsheets.</p></div>
+  <div class="rcard hob"><div class="mi"><svg class="i" viewBox="0 0 24 24"><path d="M3 20l6-10 4 6 3-4 5 8z"/><path d="M8 11.5l1-1.5 1.2 1.8"/></svg></div><h3>Travel</h3><p class="q">“Mountains taught me geology long before textbooks did.”</p><p>I love travelling to natural places and mountain regions, and reading the landscapes that shape them.</p></div>
+  <div class="rcard hob"><div class="mi"><svg class="i" viewBox="0 0 24 24"><path d="M4 10h12v4a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M16 11h2a2.5 2.5 0 0 1 0 5h-2M8 3c-1 1.5 1 2.5 0 4M12 3c-1 1.5 1 2.5 0 4"/></svg></div><h3>Chai &amp; Coffee</h3><p class="q">“Every good idea in my research started with a cup of chai, and every deadline ended with coffee.”</p><p>Chai or coffee, I’m happy with both, preferably with good conversation.</p></div>
  </div>
- <div class="gallery" id="travel" tabindex="0" aria-label="Travel photos"></div>
 </div></section>
 
-<section class="band" id="contact"><div class="wrap connect">
+<section class="band alt" id="contact"><div class="wrap connect">
  <div>
   <h2 style="margin-bottom:6px">Contact</h2>
   <p>Fredy &amp; Nadine Herrmann Institute of Earth Sciences<br>The Hebrew University of Jerusalem, Israel</p>
-  <p>arvind.shukla@mail.huji.ac.il · arvindshukla.au@gmail.com</p>
+  <p><a href="mailto:arvind.shukla@mail.huji.ac.il">arvind.shukla@mail.huji.ac.il</a> · <a href="mailto:arvindshukla.au@gmail.com">arvindshukla.au@gmail.com</a></p>
   <div class="icons" id="icons"></div>
  </div>
  <div class="quote"><p>Science is a journey to understand our planet – from the deep oceans to the changing continents.</p></div>
@@ -641,7 +638,7 @@ footer a{color:#fff}
    To add an item, copy an existing { ... }, line and edit it.
    Put the newest items at the TOP of each list.
    ===================================================================== */
-const UPDATED = "November 2026";
+const UPDATED = "December 2026";
 const PHOTO = "arvind.jpg";   // your photo (shown in the About section)
 const BANNER_PHOTOS = [
  // Real photos for the banner, from left to right – they are blended into one panorama.
@@ -649,12 +646,13 @@ const BANNER_PHOTOS = [
  // "ocean.jpg", "cores.jpg", "mountain.jpg", "river.jpg", "soil.jpg",
 ];
 const HERO_BG = "lab_banner.jpg";   // your banner photo on the right (leave "" to show the drawn banner instead)
+const MILESTONE = { image: "phd_submission.jpg", caption: "Submitting my PhD thesis with my supervisor, Prof. Sunil Kumar Singh, at CSIR-NIO, Goa (8 July 2024)" };
 const CV = "";        // upload your CV, then e.g. "Arvind_Shukla_CV.pdf"
 
 const LINKS = [
  // Leave url "" to hide an icon.
- { label: "Scholar", short: "GS", color: "#4285f4", url: "" },
- { label: "ORCID", short: "iD", color: "#8cc63f", url: "" },
+ { label: "Google Scholar", short: "GS", color: "#4285f4", url: "https://scholar.google.com/citations?user=HqeSevkAAAAJ&hl=en" },
+ { label: "ORCID", short: "iD", color: "#8cc63f", url: "https://orcid.org/0000-0002-4054-0787" },
  { label: "ResearchGate", short: "RG", color: "#00ccbb", url: "https://www.researchgate.net/profile/Arvind-Shukla-10" },
  { label: "LinkedIn", short: "in", color: "#0a66c2", url: "https://www.linkedin.com/in/arvind-shukla-ph-d-25885a122/" },
  { label: "Email", short: "@", color: "#12305e", url: "mailto:arvind.shukla@mail.huji.ac.il" },
@@ -670,7 +668,11 @@ const RESEARCH_INTERESTS = [
 ];
 
 const PUBLICATIONS = [
- // The first 6 papers appear under "Recent Publications" on the home page – keep the newest at the top.
+ // Unpublished papers: give them a status (e.g. "Under review", "In revision") and no year/DOI.
+ // When accepted, remove status and add year, journal, details and doi.
+ { status: "Under review", authors: "Shukla, A., et al.", title: "Climate and lithogenic control on authigenic neodymium isotope records and the deep-water circulation in the Arabian Sea over the past 53 ka" },
+ { status: "In revision", authors: "Kirichenko, Y., et al.", title: "Stable strontium isotopes as indicators of the origin of riverine sulfate" },
+ // The 6 newest PUBLISHED papers appear under "Recent Publications" on the home page – keep the newest at the top.
  // short: journal abbreviation shown on the coloured tile; color: tile colour (optional)
  { year: "2026", authors: "Shukla, A., Mishra, T. K., & Singh, S. K.", title: "Tracking the millennial scale variability of deep water circulation and lithogenic influence in the Arabian Sea over the past 41 ka through Nd isotope", journal: "Paleoceanography and Paleoclimatology", short: "PALEO", color: "#1b63c6", details: "41, e2025PA005310", doi: "10.1029/2025PA005310", badge: "GEOTRACES Science Highlight" },
  { year: "2026", authors: "Jena, P., Shukla, A., Nizamani, M. M., Ali, M., Qu, Z., & Lai, Z.", title: "Radioisotopes in Quaternary geochronology: Recent advances", journal: "Journal of Environmental Radioactivity", short: "JENV RAD", color: "#7a4fa3", details: "297, 108016", doi: "10.1016/j.jenvrad.2026.108016" },
@@ -680,23 +682,8 @@ const PUBLICATIONS = [
  { year: "2023", authors: "Bikkina, S., Shukla, A., Singh, S. K., Karri, D., Singh, N. D., & Sahoo, B.", title: "Link of the short-term temporal trends of Sr and Nd isotopic composition of aeolian dust over the Arabian Sea with the source emissions", journal: "Science of the Total Environment", short: "STOTEN", color: "#b5651d", details: "892, 164680", doi: "10.1016/j.scitotenv.2023.164680" },
 ];
 
-const MANUSCRIPTS = [
- { year: "", authors: "Shukla, A., et al.", title: "Climate and lithogenic control on authigenic neodymium isotope records and the deep-water circulation in the Arabian Sea over the past 53 ka", note: "Under review" },
- { year: "", authors: "Shukla, A., & Shalev, N.", title: "Source and process controlled stable strontium isotope fractionation during weathering and pedogenesis", note: "In preparation" },
- { year: "", authors: "Kirichenko, Y., et al.", title: "Stable strontium isotopes as indicators of the origin of riverine sulfate", note: "In revision" },
- { year: "", authors: "Shukla, A., & Singh, S. K.", title: "Variation in Indian Ocean circulation over the past 30 Ma based on neodymium isotopes", note: "In preparation" },
-];
-
-const PROJECTS = [
- // picture: one of "mtn", "river", "lab", "ship", "coast", "dust", "talk"
- { picture: "river", title: "Stable Sr isotopes, weathering and carbon cycling", text: "Using stable and radiogenic Sr isotopes in soils, dust and carbonate parent materials to separate source and process controls during weathering, and to link land weathering with the marine Sr cycle.", status: "Ongoing · HUJI" },
- { picture: "ship", title: "Indian Ocean circulation over 30 million years", text: "A ~30 Myr Nd-isotope record from DSDP Site 237 to test how Indian Ocean circulation responded to Tethys Seaway closure and Indonesian Throughflow evolution.", status: "Manuscript in preparation" },
- { picture: "dust", title: "Sr–Nd end-members of Indian geological provinces", text: "Building on a ~5000-point Sr–Nd compilation to define isotopic end-members for provenance studies across the Indian region.", status: "Planned" },
- { picture: "coast", title: "The Younger Dryas in the Northern Indian Ocean", text: "A review of sea-surface temperature and water-mass changes during the Younger Dryas, combining proxy records and models.", status: "In progress" },
-];
-
 const CONFERENCES = [
- // photos: list of image files, e.g. ["photos/conferences/egu2025-1.jpg", "photos/conferences/egu2025-2.jpg"]
+ // photos: optional list of photo files – they appear in the Gallery under "Conferences", e.g. ["egu2025-1.jpg", "egu2025-2.jpg"]
  // file: optional link to your poster/abstract PDF, e.g. "files/egu2025-abstract.pdf"
  { year: "2025", name: "Goldschmidt 2025", place: "Prague, Czech Republic", kind: "Poster", title: "Stable strontium isotope fractionation during pedogenic processes", photos: [] },
  { year: "2025", name: "EGU General Assembly 2025", place: "Vienna, Austria", kind: "Oral · Full travel grant", title: "Extensive intrusion of Antarctic Intermediate Water into the Arabian Sea during the Younger Dryas", photos: [] },
@@ -720,46 +707,26 @@ const FIELDWORK = [
 ];
 
 const GALLERY = [
- // Extra photos for the Gallery (lab, field, outreach...). Photos you add to
- // CONFERENCES and FIELDWORK appear here automatically – no need to list them twice.
- // category: "Research cruises", "Fieldwork", "Sampling", "Laboratory", "Conferences" or "Academic events"
+ // All your photos. Upload the photo to GitHub, then add one line here (newest first).
+ // category: "Research cruises", "Fieldwork", "Laboratory", "Conferences", "Milestones" or "Personal"
+ // Photos listed in CONFERENCES and FIELDWORK (photos: [...]) also appear here automatically.
  // { image: "mc-icp-ms.jpg", caption: "Running Sr isotopes on the Nu Plasma III MC-ICP-MS", category: "Laboratory" },
+ { image: "phd_submission.jpg", caption: "Submitting my PhD thesis with Prof. Sunil Kumar Singh, CSIR-NIO, Goa (8 July 2024)", category: "Milestones" },
 ];
 
-const HONOURS = {
- "Awards & Recognition": [
-  "Shukla et al. 2024 – most cited paper of 2025 in Paleoceanography and Paleoclimatology (AGU)",
-  "Two GEOTRACES Science Highlights (2026) and a Nature India Research Highlight (2025)",
-  "Joint CSIR-UGC NET (JRF) 2018 – All India Rank 24 · GATE 2017 qualified (Applied Geology)",
- ],
- "Fellowships & Grants": [
-  "Postdoctoral Fellowship, The Hebrew University of Jerusalem (2024)",
-  "INQUA 2027 Full Travel Grant",
-  "EGU 2025 Full Travel Grant, European Geosciences Union General Assembly",
-  "IAAS Student Scholarship, IAAS–IOLR 2024 Conference, Israel",
-  "DST-INSPIRE Fellowship (JRF + SRF), Government of India (2018–2023)",
-  "DST-INSPIRE Scholarship (2012–2017)",
- ],
- "Academic Service & Leadership": [
-  "Founding President, Paleo ECR India",
-  "Core Committee Member, IIOE-2 Early Career Scientist Network (ECSN)",
-  "Regional Representative (Israel) and Webinar Cluster member, PAGES Early-Career Network",
-  "Student Nodal Representative, Embassy of India in Israel, for The Hebrew University of Jerusalem",
- ],
-};
-
-const NEWS = [
- // type: "Conference", "Paper", "Award", "Media" or "News". link and image are optional.
- { date: "Oct 2026", type: "Award", text: "Shortlisted for the Ocean Society of India Biennial PhD Award (Geological Oceanography); presented my thesis online on 13 October." },
- { date: "Jul 2026", type: "Media", text: "Our 41 ka Arabian Sea deep-water paper was selected as a GEOTRACES Science Highlight.", link: "https://www.geotraces.org/variability-of-the-past-41ka/" },
- { date: "2026", type: "Paper", text: "New paper in Paleoceanography and Paleoclimatology on Arabian Sea deep water over the last 41 ka.", link: "https://doi.org/10.1029/2025PA005310" },
- { date: "Jan 2026", type: "Media", text: "Our Antarctic Intermediate Water paper (QSR) was featured as a GEOTRACES Science Highlight.", link: "https://www.geotraces.org/neodymium-isotopes-trace-past-antarctic-intermediate-water-circulation-in-the-arabian-sea/" },
- { date: "2025", type: "Award", text: "Our 2024 dust paper was the most cited paper of 2025 in Paleoceanography and Paleoclimatology (AGU)." },
- { date: "2025", type: "Conference", text: "Presented a poster on stable Sr isotope fractionation during pedogenesis at Goldschmidt 2025, Prague." },
- { date: "Apr 2025", type: "Conference", text: "Oral talk at the EGU General Assembly 2025, supported by a full EGU travel grant." },
- { date: "Feb 2025", type: "News", text: "Awarded PhD in Marine Science, CSIR-NIO / Goa University." },
- { date: "Dec 2024", type: "Conference", text: "Poster at the IAAS–IOLR 2024 conference in Israel, with an IAAS student scholarship." },
- { date: "Sep 2024", type: "News", text: "Joined the Hebrew University of Jerusalem as a postdoctoral fellow." },
+const HONOURS = [
+ "Postdoctoral Fellowship, The Hebrew University of Jerusalem (2024)",
+ "DST-INSPIRE Fellowship (JRF + SRF), Government of India (2018–2023)",
+ "Joint CSIR-UGC NET (JRF) 2018 – All India Rank 24",
+ "GATE 2017 qualified (Applied Geology)",
+ "DST-INSPIRE Scholarship (2012–2017)",
+ "INQUA 2027 Full Travel Grant",
+ "EGU 2025 Full Travel Grant, European Geosciences Union General Assembly",
+ "IAAS Student Scholarship, IAAS–IOLR 2024 Conference, Israel",
+ "Founding President, Paleo ECR India",
+ "Core Committee Member, IIOE-2 Early Career Scientist Network (ECSN)",
+ "Regional Representative (Israel) and Webinar Cluster member, PAGES Early-Career Network",
+ "Student Nodal Representative, Embassy of India in Israel, for The Hebrew University of Jerusalem",
 ];
 
 const MEDIA = [
@@ -770,9 +737,6 @@ const MEDIA = [
  { date: "Nov 2023", outlet: "The New Indian Express", title: "Desert storms aiding carbon sequestration in Arabian Sea: Study", url: "https://www.newindianexpress.com/states/karnataka/2023/Nov/03/desert-storms-aiding-carbon-sequestration-in-arabian-sea-study-2629543.html" },
 ];
 
-const TRAVEL = [
- // { image: "photos/place.jpg", caption: "City, Country" },
-];
 /* ========================= END OF CONTENT ========================= */
 
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -793,15 +757,15 @@ $("riList").innerHTML = RESEARCH_INTERESTS.map((r, i) => `<article class="ricard
 $("riList").querySelectorAll(".pic img").forEach(img => img.addEventListener("error", () => { const box = img.parentElement; box.innerHTML = riSvg(RESEARCH_INTERESTS[+box.dataset.i]); }));
 
 const meB = s => esc(s).replace(/Shukla, A\./g, "<b>Shukla, A.</b>");
-const cite = p => `${meB(p.authors)}${p.title ? `. ${esc(p.title)}` : ""}${p.journal ? `. <span class="j">${esc(p.journal)}</span>` : ""}${p.details ? `, ${esc(p.details)}` : ""}.`;
-const pubRow = p => `<li><span class="yr">${esc(p.year)}</span><div>${cite(p)}
+const dot = s => /[.?!]$/.test(s) ? s : s + ".";
+const cite = p => `${meB(dot(p.authors))}${p.title ? ` ${esc(dot(p.title))}` : ""}${p.journal ? ` <span class="j">${esc(p.journal)}</span>` : ""}${p.details ? `, ${esc(p.details)}.` : (p.journal ? "." : "")}`;
+const pubRow = p => `<li><span class="yr">${esc(p.year || "")}</span><div>${cite(p)}
+ ${p.status ? ` <span class="st">(${esc(p.status)})</span>` : ""}
  ${p.badge ? `<span class="badge">${esc(p.badge)}</span>` : ""}
- ${p.doi ? ` <a href="https://doi.org/${esc(p.doi)}">doi:${esc(p.doi)}</a>` : ""}
- ${p.note ? `<span class="note">${esc(p.note)}</span>` : ""}</div></li>`;
+ ${p.doi ? ` <a href="https://doi.org/${esc(p.doi)}">doi:${esc(p.doi)}</a>` : ""}</div></li>`;
 $("pubList").innerHTML = PUBLICATIONS.map(pubRow).join("");
-$("msList").innerHTML = MANUSCRIPTS.map(pubRow).join("");
 
-$("recentList").innerHTML = PUBLICATIONS.slice(0, 6).map(p => {
+$("recentList").innerHTML = PUBLICATIONS.filter(p => !p.status).slice(0, 6).map(p => {
  const url = p.doi ? `https://doi.org/${esc(p.doi)}` : "";
  return `<article class="pf"><div class="tile" style="background:${esc(p.color || "#12305e")}">${(() => { const s = p.short || p.journal.split(" ").map(w => w[0]).join(""); return `<b class="${s.replace(/ /g, "").length > 5 ? "long" : ""}">${esc(s)}</b>`; })()}<span>${esc(p.year)}</span></div>
  <div><h3>${url ? `<a href="${url}">${esc(p.title)}</a>` : esc(p.title)}</h3><p class="au">${meB(p.authors)}</p>
@@ -809,33 +773,9 @@ $("recentList").innerHTML = PUBLICATIONS.slice(0, 6).map(p => {
 }).join("");
 
 $("mediaTop").innerHTML = MEDIA.slice(0, 3).map(m => `<li><a href="${esc(m.url)}">${esc(m.title)}</a><small>${esc(m.outlet)} · ${esc(m.date)}</small></li>`).join("");
-const first = PUBLICATIONS.filter(p => p.authors.startsWith("Shukla")).length;
-$("stats").innerHTML = [[PUBLICATIONS.length, "peer-reviewed papers"], [first, "as first author"], [MANUSCRIPTS.length, "manuscripts in progress"]]
- .map(([n, l]) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("");
-$("glance").innerHTML = [[PUBLICATIONS.length, "journal papers"], [CONFERENCES.length, "conferences & trainings"], [FIELDWORK.filter(f => /cruise|sea/i.test(f.title)).length, "research cruises & training at sea"], ["6+", "years on MC-ICP-MS"]]
- .map(([n, l]) => `<div class="stat"><b>${esc(n)}</b><span>${esc(l)}</span></div>`).join("");
 
-$("projList").innerHTML = PROJECTS.map(p => `<article class="proj"><div class="th"><svg aria-hidden="true"><use href="#s-${esc(p.picture)}"/></svg></div>
- <div><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p><span class="status">${esc(p.status)}</span></div></article>`).join("");
-
-const hIcons = {
- "Awards & Recognition": '<path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 14v4M8 21h8"/>',
- "Fellowships & Grants": '<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 3 9 3 12 0v-5"/>',
- "Academic Service & Leadership": '<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c.5-4 11.5-4 12 0M14 15c3-1 7 0 7 4"/>',
-};
-$("honours").innerHTML = Object.entries(HONOURS).map(([g, items]) => `<div class="hg"><h4><svg class="i" viewBox="0 0 24 24">${hIcons[g] || hIcons["Awards & Recognition"]}</svg>${esc(g)}</h4>
- <ul>${items.map(x => `<li>${esc(x)}</li>`).join("")}</ul></div>`).join("");
-
-const types = ["All", ...new Set(NEWS.map(n => n.type))];
-let current = "All";
-const draw = () => {
- $("filters").innerHTML = types.map(t => `<button type="button" aria-pressed="${t === current}" data-t="${esc(t)}">${esc(t)}</button>`).join("");
- $("postList").innerHTML = NEWS.filter(n => current === "All" || n.type === current).map(n => `<article class="post"><small>${esc(n.date)} · ${esc(n.type)}</small>
-  <p>${esc(n.text)}${n.link ? ` <a href="${esc(n.link)}">Read more</a>` : ""}</p>
-  ${n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy">` : ""}</article>`).join("");
-};
-$("filters").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { current = b.dataset.t; draw(); } });
-draw();
+const star = '<svg class="i" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>';
+$("honours").innerHTML = `<ul class="honours">${HONOURS.map(x => `<li>${star}<span>${esc(x)}</span></li>`).join("")}</ul>`;
 
 $("icons").innerHTML = LINKS.filter(l => l.url).map(l => `<a href="${esc(l.url)}"><span class="c" style="background:${esc(l.color)}">${esc(l.short)}</span>${esc(l.label)}</a>`).join("");
 const cam = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h3l2-3h6l2 3h3v13H4z"/><circle cx="12" cy="13" r="4"/></svg>`;
@@ -847,11 +787,8 @@ const cover = (key, i, item, fallback, chip) => {
  const inner = `${pic}<span class="yr-chip">${esc(chip)}</span>${ph.length ? `<span class="count">${cam}${ph.length} photo${ph.length > 1 ? "s" : ""}</span>` : ""}`;
  return ph.length ? `<button type="button" class="cover" data-g="${key + i}" aria-label="Open photos">${inner}</button>` : `<div class="cover">${inner}</div>`;
 };
-$("confList").innerHTML = CONFERENCES.map((c, i) => `<article class="gcard">${cover("c", i, c, "talk", c.year)}<div class="gbody">
- <h3>${esc(c.name)}</h3>${c.place ? `<div class="where">${esc(c.place)}</div>` : ""}${c.title ? `<p>${esc(c.title)}</p>` : ""}
- <span class="kind">${esc(c.kind)}</span>${c.file ? ` <a class="small" href="${esc(c.file)}">Poster / abstract</a>` : ""}</div></article>`).join("");
-$("fieldList").innerHTML = FIELDWORK.map((f, i) => `<article class="gcard">${cover("f", i, f, f.picture || "ship", f.date)}<div class="gbody">
- <h3>${esc(f.title)}</h3><div class="where">${esc(f.place)}</div><p>${esc(f.text)}</p></div></article>`).join("");
+$("confList").innerHTML = CONFERENCES.map(c => `<li><span class="cy">${esc(c.year)}</span><div><b>${esc(c.name)}</b>${c.place ? `<span class="cp">, ${esc(c.place)}</span>` : ""} <span class="kind">${esc(c.kind)}</span>${c.title ? `<i>${esc(c.title)}</i>` : ""}${c.file ? ` <a class="small" href="${esc(c.file)}">Poster / abstract</a>` : ""}</div></li>`).join("");
+$("fieldList").innerHTML = FIELDWORK.map(f => `<li><span class="cy">${esc(f.date)}</span><div><b>${esc(f.title)}</b><span class="cp">, ${esc(f.place)}</span><i>${esc(f.text)}</i></div></li>`).join("");
 $("mediaList").innerHTML = MEDIA.map(m => `<li><a href="${esc(m.url)}">${esc(m.title)}</a><small>${esc(m.outlet)} · ${esc(m.date)}</small></li>`).join("");
 
 const allPhotos = [
@@ -859,13 +796,15 @@ const allPhotos = [
  ...FIELDWORK.flatMap(f => (f.photos || []).map(src => ({ src, cap: f.title, cat: /cruise|sea/i.test(f.title) ? "Research cruises" : "Fieldwork" }))),
  ...CONFERENCES.flatMap(c => (c.photos || []).map(src => ({ src, cap: `${c.name}${c.place ? ", " + c.place : ""}`, cat: "Conferences" }))),
 ];
-const cats = ["All", ...new Set(allPhotos.map(p => p.cat))];
+const order = ["Research cruises", "Fieldwork", "Laboratory", "Conferences", "Milestones", "Personal"];
+const cats = ["All", ...[...new Set(allPhotos.map(p => p.cat))].sort((a, b) => (order.indexOf(a) + 99) % 99 - (order.indexOf(b) + 99) % 99)];
 let gCur = "All";
 const drawG = () => {
+ if (allPhotos.length < 2) $("gFilters").style.display = "none";
  if (!allPhotos.length) {
   $("gFilters").style.display = "none";
   $("pGrid").className = "pempty";
-  $("pGrid").innerHTML = ["ship", "mtn", "lab", "talk"].map(s => `<div><svg aria-hidden="true"><use href="#s-${s}"/></svg></div>`).join("") + `<p class="pnote">Photos from cruises, fieldwork, the lab and conferences are coming soon.</p>`;
+  $("pGrid").innerHTML = `<p class="pnote">Photos coming soon.</p>`;
   return;
  }
  $("gFilters").innerHTML = cats.map(c => `<button type="button" aria-pressed="${c === gCur}" data-c="${esc(c)}">${esc(c)}</button>`).join("");
@@ -875,6 +814,12 @@ const drawG = () => {
 };
 $("gFilters").addEventListener("click", e => { const b = e.target.closest("button"); if (b) { gCur = b.dataset.c; drawG(); } });
 drawG();
+
+if (MILESTONE.image) {
+ $("milestone").innerHTML = `<button type="button" class="cover ms" data-g="ms" aria-label="Enlarge photo"><img src="${esc(MILESTONE.image)}" alt="${esc(MILESTONE.caption)}" loading="lazy"></button><figcaption>${esc(MILESTONE.caption)}</figcaption>`;
+ groups.ms = [{ src: MILESTONE.image, cap: MILESTONE.caption }];
+ $("milestone").querySelector("img").addEventListener("error", () => $("milestone").remove());
+} else $("milestone").remove();
 
 let lbSet = [], lbI = 0;
 const lb = $("lb");
@@ -888,8 +833,6 @@ $("lbN").addEventListener("click", () => { lbI = (lbI + 1) % lbSet.length; show(
 lb.addEventListener("click", e => { if (e.target === lb) close(); });
 document.addEventListener("keydown", e => { if (!lb.classList.contains("on")) return; if (e.key === "Escape") close(); if (e.key === "ArrowRight") $("lbN").click(); if (e.key === "ArrowLeft") $("lbP").click(); });
 
-$("travel").innerHTML = TRAVEL.map(t => `<figure><img src="${esc(t.image)}" alt="${esc(t.caption)}" loading="lazy"><figcaption>${esc(t.caption)}</figcaption></figure>`).join("");
-if (!TRAVEL.length) $("travel").style.display = "none";
 $("year").textContent = new Date().getFullYear();
 $("updated").textContent = UPDATED;
 }
